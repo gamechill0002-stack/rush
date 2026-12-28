@@ -1,10 +1,13 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Andes Perú">
 <title>Control · ANDES PERÚ</title><meta name="theme-color" content="#0b1020">
 <style>
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
-html,body{width:100%;height:100%;overflow:hidden;background:#0b1020;color:#fff;font-family:"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-user-select:none;user-select:none;touch-action:none;overscroll-behavior:none}
+#pad,#pad *{touch-action:none;-webkit-user-select:none;user-select:none}
+#join,#join *{touch-action:manipulation}
+html,body{position:fixed;inset:0;width:100%;height:100%;overflow:hidden;-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-touch-callout:none;background:#0b1020;color:#fff;font-family:"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-user-select:none;user-select:none;touch-action:none;overscroll-behavior:none}
 :root{--c:#12b5ff}
 .hid{display:none!important}
 .logo{font:italic 900 44px/.88 "Arial Black",Impact,Arial,sans-serif;transform:skewX(-6deg);letter-spacing:-.02em}.logo b{display:block;color:#ffd21f}
@@ -55,5 +58,5 @@ body.tilt .steer{opacity:.35}
 </div>
 <div id="rot">Gira tu celular<br>para jugar en horizontal</div>
 <script>if(typeof globalThis==="undefined")window.globalThis=window;</script>
-<script src="control.js?v=12280350"></script>
+<script src="control.js?v=12280435"></script>
 </body></html>

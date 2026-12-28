@@ -1,0 +1,21 @@
+# ANDES PERÚ – Créditos y licencias
+
+## Música
+
+| Pieza | Intérpretes | Grabación | Compositor | Fuente |
+|---|---|---|---|---|
+| El cóndor pasa | Orquesta del Zoológico (Lima) | Victor 69903, matriz G-2295, 27/08/1917, Lima | Daniel Alomía Robles (1871–1942) | Discography of American Historical Recordings, UC Santa Barbara Library: https://adp.library.ucsb.edu/index.php/objects/detail/43983/Victor_69903 |
+| Huayno peruano | Victor Orchestra | Victor 69903, matriz B-21076, 12/11/1917 | No identificado (tema tradicional) | La misma ficha |
+
+- **Grabaciones:** en Estados Unidos, las grabaciones publicadas antes de 1923 están en dominio público desde el 1/1/2022 (Music Modernization Act). La Biblioteca de la UCSB declara que sus digitalizaciones anteriores a 1923 pueden descargarse y usarse libremente: https://adp.library.ucsb.edu/index.php/resources/detail/460 . En el Perú, los fonogramas se protegen 70 años desde su publicación (D. Leg. 822).
+- **Composición de "El cóndor pasa":** en el Perú está en dominio público desde el 1/1/2013 (70 años tras la muerte del autor, D. Leg. 822). Además es Patrimonio Cultural de la Nación (2004); hay que respetar el derecho moral: nombrar siempre al autor y no deformar la obra.
+- **Pendiente si el juego se publica fuera del Perú:** en Estados Unidos hubo una edición registrada en 1933 (Edward B. Marks Music Corp.), que allí podría seguir protegida hasta fines de 2028. Conviene confirmarlo con un abogado antes de publicar en tiendas de otros países.
+- Los archivos se limpiaron (ruido de aguja, volumen) y se convirtieron a MP3 mono de 64 kbps. Los originales están en `Descargas` con los nombres `andesperu_condor_pasa_1917.mp3` y `andesperu_huayno_peruano_1917.mp3`.
+- La base rítmica de las carreras y todos los efectos se generan por código (obra propia).
+
+## Código y gráficos
+
+- Juego, pistas, personajes, vehículos y edificios: obra propia, generados por código.
+- Bibliotecas: three.js (MIT), qrcode-generator (MIT), @supabase/supabase-js (MIT).
+
+Esto es información general, no asesoría legal.

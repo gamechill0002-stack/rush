@@ -41,6 +41,7 @@ html,body{width:100%;height:100%;overflow:hidden;background:#0b1020;color:#fff;f
 #lob-go b{color:#ffd21f}
 #net{position:fixed;right:calc(var(--u)*2);top:calc(var(--u)*1.4);font-size:calc(var(--u)*1.7);opacity:.85;z-index:5}#net.err{color:#ff8a8a;opacity:1;font-weight:700}
 body.racing #net.on{display:none}
+#tune{position:absolute;left:calc(var(--u)*7);bottom:calc(var(--u)*3.6);font-size:calc(var(--u)*1.8);font-weight:700;color:#ffd21f;text-shadow:0 2px 8px rgba(0,0,0,.6)}
 #snd{position:absolute;left:calc(var(--u)*7);bottom:calc(var(--u)*1.3);font-size:calc(var(--u)*1.7);opacity:.8}
 /* carrera */
 #views{position:fixed;inset:0;pointer-events:none}
@@ -91,7 +92,7 @@ body.racing #net.on{display:none}
   <div class="l-top">
     <div>
       <div class="logo">ANDES<b>PERÚ</b></div>
-      <div class="tag">Descenso extremo en bici de montaña. Hasta 4 jugadores en este televisor.</div>
+      <div class="tag">Descenso extremo por las calles y cerros del Perú. Hasta 4 jugadores en este televisor.</div>
       <div class="steps"><span><i>1</i>Escanea el código con la cámara de tu celular</span><span><i>2</i>Tu celular se convierte en el control</span><span><i>3</i>Invita a tus amigos: cada uno con su celular</span></div>
     </div>
     <div class="qrcard"><h3>ESCANEA PARA JUGAR</h3><div id="qr"></div><p>o entra a <b id="url"></b> y escribe</p><div id="code"></div></div>
@@ -99,10 +100,11 @@ body.racing #net.on{display:none}
   <div id="lob-go"></div>
   <div class="l-bot"><div id="slots"></div><div class="track"><small>Pista <span id="tr-n"></span> · cámbiala con ◀ ▶ en tu control</small><b id="tr-name"></b><span id="tr-sub"></span></div></div>
   <div id="snd">Sonido: presiona OK en el control remoto del televisor para activarlo</div>
+  <div id="tune"></div>
 </div>
 <div id="results" class="hid"><div class="res"><h2>RESULTADOS<small id="res-track"></small></h2><table><tbody id="res-body"></tbody></table><p>Toca <b>INICIAR</b> en el control para correr en <b id="res-next"></b></p></div></div>
 <div id="toast"></div><div id="net">Conectando…</div><div id="dbg"></div>
 <div id="load">Cargando ANDES PERÚ…</div>
-<script>window.RUSH_BUILD="12280350";if(typeof globalThis==="undefined")window.globalThis=window;</script>
-<script src="tv.js?v=12280350"></script>
+<script>window.RUSH_BUILD="12280435";if(typeof globalThis==="undefined")window.globalThis=window;</script>
+<script src="tv.js?v=12280435"></script>
 </body></html>

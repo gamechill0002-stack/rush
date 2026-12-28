@@ -80,7 +80,8 @@ Pedido del dueño tras probar en su televisor LG (video: ~10 cuadros por segundo
 - Cámara: más alta (2.95 m) y un poco más atrás, mirando más adelante, para ver el camino.
 - Optimización de distancia y piezas fijas activada en todos los niveles gráficos (antes solo en bajo).
 - Realismo de ciudad: fachadas con fotos reales (atlas `tex/ciudad.webp` de ambientCG, CC0) en Miraflores, Barrios Altos, Comas y laderas (`wallBox`, `withWall`, material `matF`); asfalto con foto (`tex/asfalto.webp`) en pistas de ciudad.
-- Pendiente de realismo: árboles y palmeras, veredas, autos estacionados, vegetación, luz; aplicar a montaña.
+- 09:30: árbol de ciudad nuevo (copa irregular de 8 macizos deformados, ramas) y autos estacionados junto a la vereda en zonas urbanas (`auto_p`, fuera de la pista, sin choque).
+- Pendiente de realismo: veredas con foto, palmeras, vegetación y rocas de montaña, luz; fachadas de estilo limeño.
 
 ## Recursos pendientes (no conseguidos todavía)
 - **Ciclista humano con esqueleto (glTF/GLB, 8–15 mil triángulos, rig humanoide, texturas 1K–2K)** y **bici de descenso detallada (GLB)** con licencia para uso comercial. El modelo actual está hecho por código: es un paso intermedio, no el resultado final. Opciones a evaluar: Quaternius Universal Base Characters (CC0), Mixamo (requiere cuenta de Adobe del usuario), Sketchfab CC-BY (requiere cuenta).

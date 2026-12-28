@@ -27,6 +27,10 @@
 ## Recursos incorporados
 Ver `CREDITOS.md` (texturas Poly Haven CC0; música de 1917 en dominio público).
 
+## Avance 28/12, 00:40
+- Integrado un cuerpo humano con esqueleto (Quaternius, CC0, `modelos/ciclista.glb`, 6 300 triángulos): se posa cada cuadro con cinemática inversa (pelvis, columna, cuello, brazos, piernas, pies) y la ropa se colorea por zonas según el hueso dominante. Casco, zapatillas y dorsal van sujetos a los huesos. En calidad baja se usa el ciclista hecho por código.
+- Límites: la ropa es ceñida (pintada sobre el cuerpo), no hay animaciones grabadas (todo es procedural), los dedos quedan semiabiertos.
+
 ## Recursos pendientes (no conseguidos todavía)
 - **Ciclista humano con esqueleto (glTF/GLB, 8–15 mil triángulos, rig humanoide, texturas 1K–2K)** y **bici de descenso detallada (GLB)** con licencia para uso comercial. El modelo actual está hecho por código: es un paso intermedio, no el resultado final. Opciones a evaluar: Quaternius Universal Base Characters (CC0), Mixamo (requiere cuenta de Adobe del usuario), Sketchfab CC-BY (requiere cuenta).
 - Árboles y rocas con más detalle (Poly Haven tiene modelos CC0), mapas de normales en el terreno (ya descargado `senda_n.webp`, sin usar), HDRI de cielo.

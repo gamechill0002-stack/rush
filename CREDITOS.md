@@ -24,6 +24,14 @@
 
 Fuente y licencia: https://polyhaven.com/license (todo el catálogo es CC0, uso comercial libre). Se redujeron a 1024 px y se convirtieron a mapas de detalle en WebP.
 
+## Modelo del ciclista
+
+| Archivo | Recurso original | Autor | Licencia |
+|---|---|---|---|
+| `modelos/ciclista.glb` | Universal Base Characters (versión Standard), modelo Superhero_Male_FullBody | Quaternius | CC0 |
+
+Fuente: https://quaternius.itch.io/universal-base-characters ("Free to use in personal, educational and commercial projects. CC0 License"). Se quitaron texturas y mallas de cara, y se simplificó a unos 6 300 triángulos. La ropa se pinta por zonas del esqueleto; casco, zapatillas, dorsal y bicicleta son obra propia.
+
 ## Código y gráficos
 
 - Juego, pistas, personajes, vehículos y edificios: obra propia, generados por código.

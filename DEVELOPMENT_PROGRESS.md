@@ -58,6 +58,10 @@ Ver `CREDITOS.md` (texturas Poly Haven CC0; música de 1917 en dominio público)
 - `control.js` / `c.html`: modo disparo automático (el mando se pone rojo y GOLPE pasa a DISPARAR ×N) con el mensaje `fx: gunN`.
 - Publicado solo en GitHub Pages (Netlify sin créditos).
 
+## Enlaces cortos (28/12, 07:30)
+- Netlify en pausa para publicar hasta el 13/01/2027 (créditos del plan gratis). `andesperu.netlify.app` sigue en línea con la versión 12281148 (sin armas).
+- Enlaces cortos gratis (is.gd, sin cuenta, no se pueden editar): `is.gd/andesperu` → juego en GitHub Pages; `is.gd/andesmando` → `c.html`. La sala muestra `is.gd/andesmando` cuando el juego se sirve desde github.io.
+
 ## Recursos pendientes (no conseguidos todavía)
 - **Ciclista humano con esqueleto (glTF/GLB, 8–15 mil triángulos, rig humanoide, texturas 1K–2K)** y **bici de descenso detallada (GLB)** con licencia para uso comercial. El modelo actual está hecho por código: es un paso intermedio, no el resultado final. Opciones a evaluar: Quaternius Universal Base Characters (CC0), Mixamo (requiere cuenta de Adobe del usuario), Sketchfab CC-BY (requiere cuenta).
 - Árboles y rocas con más detalle (Poly Haven tiene modelos CC0), mapas de normales en el terreno (ya descargado `senda_n.webp`, sin usar), HDRI de cielo.

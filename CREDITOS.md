@@ -50,4 +50,4 @@ Esto es información general, no asesoría legal.
 
 ## Texturas de ciudad (fachadas, ladrillo, tarrajeo y asfalto)
 - Fuente: ambientCG (https://ambientcg.com), licencia **CC0 1.0** (dominio público, uso comercial permitido, sin atribución obligatoria).
-- Materiales usados: `Facade018A`, `Facade019A`, `Bricks097`, `PaintedPlaster017` (atlas `tex/ciudad.webp`) y `Asphalt031` (`tex/asfalto.webp`). Descargados el 28/12/2026 en 1K-JPG y reducidos.
+- Materiales usados: `Facade018A`, `Facade019A`, `Bricks097`, `PaintedPlaster017` (atlas `tex/ciudad.webp`) `Asphalt031` (`tex/asfalto.webp`) y `PavingStones152` (`tex/vereda.webp`). Descargados el 28/12/2026 en 1K-JPG y reducidos.

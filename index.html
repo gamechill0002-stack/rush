@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ANDES RUSH – Descenso extremo</title>
+<meta name="description" content="Juego de descenso en bicicleta de montaña para el televisor. Tu celular es el control.">
+<meta name="theme-color" content="#0b1020">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden;background:#0b1020;color:#fff;font-family:"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-user-select:none;user-select:none}
+:root{--u:min(1vh,.5625vw)}
+#gl{position:fixed;left:0;top:0;width:100vw;height:100vh;display:block}
+.hid{display:none!important}
+.logo{font:italic 900 calc(var(--u)*11)/.86 "Arial Black",Impact,Arial,sans-serif;letter-spacing:-.02em;color:#fff;text-shadow:0 calc(var(--u)*.5) 0 #0b1020,0 calc(var(--u)*1.2) calc(var(--u)*3) rgba(0,0,0,.5);transform:skewX(-6deg)}
+.logo b{display:block;color:#ffd21f}
+#load{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(var(--u)*2);background:#0b1020;font-size:calc(var(--u)*3);text-align:center;z-index:50;padding:5vw}
+/* sala */
+#lobby{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:calc(var(--u)*5) calc(var(--u)*7);background:linear-gradient(90deg,rgba(8,12,26,.82) 0%,rgba(8,12,26,.35) 48%,rgba(8,12,26,.72) 100%)}
+.l-top{display:flex;justify-content:space-between;align-items:flex-start;gap:calc(var(--u)*4)}
+.tag{font-size:calc(var(--u)*3);font-weight:700;margin-top:calc(var(--u)*2.2);max-width:calc(var(--u)*70);line-height:1.25;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+.steps{margin-top:calc(var(--u)*3);display:flex;flex-direction:column;gap:calc(var(--u)*1.4);font-size:calc(var(--u)*2.7);font-weight:600;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+.steps span{display:flex;align-items:center;gap:calc(var(--u)*1.6)}
+.steps i{flex:none;width:calc(var(--u)*5);height:calc(var(--u)*5);border-radius:50%;background:#12b5ff;color:#06101e;font:900 calc(var(--u)*2.8)/calc(var(--u)*5) Arial,sans-serif;text-align:center;font-style:normal}
+.qrcard{flex:none;background:#fff;color:#0b1020;border-radius:calc(var(--u)*3);padding:calc(var(--u)*2.4);width:calc(var(--u)*46);text-align:center;box-shadow:0 calc(var(--u)*2) calc(var(--u)*6) rgba(0,0,0,.5)}
+.qrcard h3{font:900 calc(var(--u)*2.6)/1.1 Arial,sans-serif;margin-bottom:calc(var(--u)*1.2)}
+#qr svg{width:100%;height:auto;display:block}
+.qrcard p{font-size:calc(var(--u)*1.9);margin-top:calc(var(--u)*1);color:#39425a;word-break:break-all}
+.qrcard p b{color:#0b1020}
+#code{display:inline-block;font:900 calc(var(--u)*5)/1 "Arial Black",Arial,sans-serif;letter-spacing:.18em;color:#0b1020;background:#ffd21f;border-radius:calc(var(--u)*1.2);padding:calc(var(--u)*.6) calc(var(--u)*1.6) calc(var(--u)*.6) calc(var(--u)*2.2);margin-top:calc(var(--u)*.8)}
+.l-bot{display:flex;align-items:flex-end;gap:calc(var(--u)*3)}
+#slots{display:flex;gap:calc(var(--u)*1.6);flex:1}
+.slot{flex:1;border-radius:calc(var(--u)*2);padding:calc(var(--u)*1.8);background:rgba(10,14,30,.72);border:calc(var(--u)*.4) dashed rgba(255,255,255,.28);opacity:.75}
+.slot i{display:block;width:calc(var(--u)*4.4);height:calc(var(--u)*4.4);border-radius:50%;background:var(--c);margin-bottom:calc(var(--u)*1);opacity:.45}
+.slot b{display:block;font-size:calc(var(--u)*2.8);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.slot small{font-size:calc(var(--u)*1.9);opacity:.8}
+.slot.on{opacity:1;border:calc(var(--u)*.4) solid var(--c);background:rgba(10,14,30,.88)}.slot.on i{opacity:1;box-shadow:0 0 calc(var(--u)*2) var(--c)}
+.track{flex:none;width:calc(var(--u)*46);border-radius:calc(var(--u)*2);padding:calc(var(--u)*1.8) calc(var(--u)*2.2);background:rgba(10,14,30,.88);border:calc(var(--u)*.4) solid #ffd21f}
+.track small{font-size:calc(var(--u)*1.8);text-transform:uppercase;letter-spacing:.12em;color:#ffd21f;font-weight:800}
+.track b{display:block;font:italic 900 calc(var(--u)*4)/1.05 "Arial Black",Arial,sans-serif;margin:calc(var(--u)*.4) 0}
+.track span{font-size:calc(var(--u)*2)}
+#lob-go{position:absolute;left:0;right:0;bottom:calc(var(--u)*24);text-align:center;font-size:calc(var(--u)*3.2);font-weight:700;text-shadow:0 2px 10px rgba(0,0,0,.8)}
+#lob-go b{color:#ffd21f}
+#net{position:fixed;right:calc(var(--u)*2);top:calc(var(--u)*1.4);font-size:calc(var(--u)*1.7);opacity:.85;z-index:5}#net.err{color:#ff8a8a;opacity:1;font-weight:700}
+body.racing #net.on{display:none}
+#snd{position:absolute;left:calc(var(--u)*7);bottom:calc(var(--u)*1.3);font-size:calc(var(--u)*1.7);opacity:.8}
+/* carrera */
+#views{position:fixed;inset:0;pointer-events:none}
+.vw{position:absolute;overflow:hidden;--k:1;border:0 solid #0b1020}
+.vw.sm{--k:.72;box-shadow:inset 0 0 0 calc(var(--u)*.3) #0b1020}
+.vw.logo4{background:#0b1020;display:flex;align-items:center;justify-content:center}.vw.logo4 .logo{font-size:calc(var(--u)*8)}
+.v-pos{position:absolute;left:calc(var(--u)*3*var(--k));top:calc(var(--u)*2.4*var(--k));font:italic 900 calc(var(--u)*11*var(--k))/1 "Arial Black",Impact,Arial,sans-serif;text-shadow:0 calc(var(--u)*.5) 0 rgba(0,0,0,.55)}
+.v-pos b::after{content:"º";font-size:.5em;vertical-align:top}.v-pos small{font-size:.34em;opacity:.9;margin-left:.2em}
+.v-name{position:absolute;left:calc(var(--u)*3*var(--k));top:calc(var(--u)*14.5*var(--k));background:var(--c);color:#06101e;font-weight:900;font-size:calc(var(--u)*2.3*var(--k));padding:calc(var(--u)*.4*var(--k)) calc(var(--u)*1.4*var(--k));border-radius:calc(var(--u)*1*var(--k));transform:skewX(-8deg)}
+.v-spd{position:absolute;right:calc(var(--u)*3*var(--k));bottom:calc(var(--u)*8.5*var(--k));text-align:right;font:italic 900 calc(var(--u)*8*var(--k))/1 "Arial Black",Impact,Arial,sans-serif;text-shadow:0 calc(var(--u)*.4) 0 rgba(0,0,0,.55)}
+.v-spd small{font-size:.3em;margin-left:.25em}
+.v-time{position:absolute;right:calc(var(--u)*3*var(--k));top:calc(var(--u)*2.6*var(--k));font:900 calc(var(--u)*3.6*var(--k))/1 "Arial Black",Arial,sans-serif;font-variant-numeric:tabular-nums;text-shadow:0 2px 6px rgba(0,0,0,.6)}
+.v-adr{position:absolute;right:calc(var(--u)*3*var(--k));bottom:calc(var(--u)*3*var(--k));width:calc(var(--u)*34*var(--k));height:calc(var(--u)*3.6*var(--k));border-radius:calc(var(--u)*2);background:rgba(8,12,26,.7);border:calc(var(--u)*.3) solid rgba(255,255,255,.5);overflow:hidden;transform:skewX(-12deg)}
+.v-adr i{position:absolute;left:0;top:0;bottom:0;width:30%;background:linear-gradient(90deg,#ff8a1f,#ffd21f)}
+.v-adr span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:900 calc(var(--u)*1.9*var(--k))/1 Arial,sans-serif;letter-spacing:.2em;color:#fff;text-shadow:0 1px 3px #000;opacity:.5}
+.v-adr.rdy span{opacity:1}.v-adr.go{border-color:#ffd21f;box-shadow:0 0 calc(var(--u)*3) #ff8a1f}.v-adr.go i{background:linear-gradient(90deg,#ff3d6e,#ffd21f)}
+.v-prog{position:absolute;left:28%;right:28%;top:calc(var(--u)*3.4*var(--k));height:calc(var(--u)*.8*var(--k));border-radius:9px;background:rgba(8,12,26,.6);box-shadow:0 0 0 calc(var(--u)*.2) rgba(255,255,255,.4)}
+.v-prog i{position:absolute;top:50%;width:calc(var(--u)*1.6*var(--k));height:calc(var(--u)*1.6*var(--k));margin:calc(var(--u)*-.8*var(--k)) 0 0 calc(var(--u)*-.8*var(--k));border-radius:50%;border:calc(var(--u)*.25) solid #0b1020}
+.v-prog i.me{width:calc(var(--u)*2.6*var(--k));height:calc(var(--u)*2.6*var(--k));margin:calc(var(--u)*-1.3*var(--k)) 0 0 calc(var(--u)*-1.3*var(--k));border-color:#fff;z-index:2}
+.v-msg{position:absolute;left:0;right:0;top:24%;text-align:center;font:italic 900 calc(var(--u)*5.4*var(--k))/1.1 "Arial Black",Impact,Arial,sans-serif;text-shadow:0 calc(var(--u)*.45) 0 rgba(0,0,0,.6);opacity:0;transform:scale(.6);transition:opacity .15s,transform .2s cubic-bezier(.2,1.6,.4,1)}
+.v-msg.on{opacity:1;transform:scale(1) skewX(-6deg)}.v-msg.good{color:#ffd21f}.v-msg.bad{color:#ff5a6e}
+.v-fin{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(8,12,26,.45);font:italic 900 calc(var(--u)*7*var(--k))/1 "Arial Black",Impact,Arial,sans-serif;color:#ffd21f;text-shadow:0 calc(var(--u)*.5) 0 rgba(0,0,0,.6)}
+.v-fin b{font-size:2.4em;color:#fff}.v-fin small{font-size:.5em;color:#fff;font-style:normal}
+.v-lines{position:absolute;inset:0;opacity:0;transition:opacity .25s;background:repeating-conic-gradient(from 0deg at 50% 46%,rgba(255,255,255,0) 0deg 5deg,rgba(255,255,255,.13) 5.4deg 6deg);-webkit-mask-image:radial-gradient(circle at 50% 46%,transparent 34%,#000 78%);mask-image:radial-gradient(circle at 50% 46%,transparent 34%,#000 78%)}
+.v-lines.on{opacity:1}
+#count{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;font:italic 900 calc(var(--u)*36)/1 "Arial Black",Impact,Arial,sans-serif;color:#fff;text-shadow:0 calc(var(--u)*1) 0 rgba(0,0,0,.5);pointer-events:none;opacity:0}
+#count.go{animation:cnt .9s ease-out both}#count.ya{color:#ffd21f}
+@keyframes cnt{0%{opacity:0;transform:scale(2.2)}18%{opacity:1;transform:scale(1)}75%{opacity:1}100%{opacity:0;transform:scale(.8)}}
+/* resultados */
+#results{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(8,12,26,.78)}
+.res{width:calc(var(--u)*110);max-width:92vw;background:#101731;border-radius:calc(var(--u)*3);padding:calc(var(--u)*3.4) calc(var(--u)*4.4);border:calc(var(--u)*.4) solid #ffd21f}
+.res h2{font:italic 900 calc(var(--u)*6)/1 "Arial Black",Impact,Arial,sans-serif;color:#ffd21f}.res h2 small{font-size:.42em;color:#fff;margin-left:.6em;font-style:normal}
+.res table{width:100%;border-collapse:collapse;margin:calc(var(--u)*2) 0;font-size:calc(var(--u)*3)}
+.res td{padding:calc(var(--u)*.75) calc(var(--u)*1.2);border-bottom:1px solid rgba(255,255,255,.12)}
+.res td.p{width:12%;font:italic 900 1.15em "Arial Black",Arial,sans-serif}.res td.t{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+.res td i{display:inline-block;width:.8em;height:.8em;border-radius:50%;margin-right:.6em;vertical-align:-.05em}.res td small{opacity:.55;font-size:.7em}
+.res tr.hu td{background:rgba(255,210,31,.12);font-weight:800}
+.res p{font-size:calc(var(--u)*2.5);text-align:center}.res p b{color:#ffd21f}
+#toast{position:fixed;left:50%;top:calc(var(--u)*4);transform:translate(-50%,-200%);background:#fff;color:#0b1020;font-size:calc(var(--u)*2.8);padding:calc(var(--u)*1.2) calc(var(--u)*3);border-radius:calc(var(--u)*5);transition:transform .3s;z-index:20;box-shadow:0 8px 30px rgba(0,0,0,.4)}
+#toast.on{transform:translate(-50%,0)}#toast i{display:inline-block;width:.8em;height:.8em;border-radius:50%;margin-right:.3em}
+#dbg{position:fixed;left:6px;bottom:4px;font:12px monospace;color:#fff;text-shadow:0 0 3px #000;z-index:60}
+</style></head>
+<body>
+<canvas id="gl"></canvas>
+<div id="views"></div>
+<div id="count" class="hid"></div>
+<div id="lobby" class="hid">
+  <div class="l-top">
+    <div>
+      <div class="logo">ANDES<b>RUSH</b></div>
+      <div class="tag">Descenso extremo en bici de montaña. Hasta 4 jugadores en este televisor.</div>
+      <div class="steps"><span><i>1</i>Escanea el código con la cámara de tu celular</span><span><i>2</i>Tu celular se convierte en el control</span><span><i>3</i>Invita a tus amigos: cada uno con su celular</span></div>
+    </div>
+    <div class="qrcard"><h3>ESCANEA PARA JUGAR</h3><div id="qr"></div><p>o entra a <b id="url"></b> y escribe</p><div id="code"></div></div>
+  </div>
+  <div id="lob-go"></div>
+  <div class="l-bot"><div id="slots"></div><div class="track"><small>Pista <span id="tr-n"></span> · cámbiala con ◀ ▶ en tu control</small><b id="tr-name"></b><span id="tr-sub"></span></div></div>
+  <div id="snd">Sonido: presiona OK en el control remoto del televisor para activarlo</div>
+</div>
+<div id="results" class="hid"><div class="res"><h2>RESULTADOS<small id="res-track"></small></h2><table><tbody id="res-body"></tbody></table><p>Toca <b>INICIAR</b> en el control para correr en <b id="res-next"></b></p></div></div>
+<div id="toast"></div><div id="net">Conectando…</div><div id="dbg"></div>
+<div id="load">Cargando ANDES RUSH…</div>
+<script>window.RUSH_BUILD="12280303";if(typeof globalThis==="undefined")window.globalThis=window;</script>
+<script src="tv.js?v=12280303"></script>
+</body></html>

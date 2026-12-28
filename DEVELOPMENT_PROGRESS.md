@@ -82,6 +82,7 @@ Pedido del dueño tras probar en su televisor LG (video: ~10 cuadros por segundo
 - Realismo de ciudad: fachadas con fotos reales (atlas `tex/ciudad.webp` de ambientCG, CC0) en Miraflores, Barrios Altos, Comas y laderas (`wallBox`, `withWall`, material `matF`); asfalto con foto (`tex/asfalto.webp`) en pistas de ciudad.
 - 09:30: árbol de ciudad nuevo (copa irregular de 8 macizos deformados, ramas) y autos estacionados junto a la vereda en zonas urbanas (`auto_p`, fuera de la pista, sin choque).
 - 10:15: veredas con foto de adoquín (`tex/vereda.webp`, peso `wt` en zonas calle/avenida/cerro), rocas nuevas (bloque irregular con grietas), copas de árbol más claras, autos con cabina inclinada.
+- 10:40: sedán con silueta real (perfil lateral extruido, lunas oscuras, aros) para tráfico y estacionados; luz de atardecer en Miraflores y Cañón Rojo (sol bajo naranja `light`/`lightI`, relleno frío `amb`/`ambI`, sombras largas).
 - Pendiente de realismo: modelos 3D reales de autos, palmeras, vegetación y rocas de montaña, luz; fachadas de estilo limeño.
 
 ## Recursos pendientes (no conseguidos todavía)

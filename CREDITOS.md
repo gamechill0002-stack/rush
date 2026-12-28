@@ -32,6 +32,15 @@ Fuente y licencia: https://polyhaven.com/license (todo el catálogo es CC0, uso 
 
 Fuente: https://quaternius.itch.io/universal-base-characters ("Free to use in personal, educational and commercial projects. CC0 License"). Se quitaron texturas y mallas de cara, y se simplificó a unos 6 300 triángulos. La ropa se pinta por zonas del esqueleto; casco, zapatillas, dorsal y bicicleta son obra propia.
 
+## Armas (premios en la pista)
+
+| Archivos | Recurso original | Autor | Licencia |
+|---|---|---|---|
+| `a_subfusil.glb`, `a_franco.glb`, `a_pistola.glb` | Free Classic Weapons Pack | Stein Games (stein-indie.itch.io) | CC0 |
+| `a_fusil.glb`, `a_escopeta.glb` | Free CC0 Guns & Explosives Pack | 3dmodelscc0 (itch.io) | CC0 |
+
+Son los mismos modelos convertidos para PIUM.
+
 ## Código y gráficos
 
 - Juego, pistas, personajes, vehículos y edificios: obra propia, generados por código.

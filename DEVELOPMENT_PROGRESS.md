@@ -52,6 +52,12 @@ Ver `CREDITOS.md` (texturas Poly Haven CC0; música de 1917 en dominio público)
 - Sin hacer: público (no hay modelos de personas vestidas), fachadas con relieve real, veredas detalladas, vehículos estacionados.
 - Netlify quedó sin créditos tras esta publicación: usar GitHub Pages hasta que se renueven.
 
+## Armas como premio (28/12, 07:20) – pedido del dueño, con balas realistas
+- `carrera.js`: `GUNS` (balas y alcance), premios `race.guns` cada ~300 m, `aimTarget` (rival más cercano adelante), `shoot` (el botón GOLPE dispara si hay balas; el blanco cae como en una caída), los rivales automáticos también disparan.
+- `tv.js`: modelos de PIUM (`a_*.glb`, CC0) como premio con resplandor rojo, arma en el manubrio, trazadora, mira sobre el objetivo, contador de balas, mensajes y sonido.
+- `control.js` / `c.html`: modo disparo automático (el mando se pone rojo y GOLPE pasa a DISPARAR ×N) con el mensaje `fx: gunN`.
+- Publicado solo en GitHub Pages (Netlify sin créditos).
+
 ## Recursos pendientes (no conseguidos todavía)
 - **Ciclista humano con esqueleto (glTF/GLB, 8–15 mil triángulos, rig humanoide, texturas 1K–2K)** y **bici de descenso detallada (GLB)** con licencia para uso comercial. El modelo actual está hecho por código: es un paso intermedio, no el resultado final. Opciones a evaluar: Quaternius Universal Base Characters (CC0), Mixamo (requiere cuenta de Adobe del usuario), Sketchfab CC-BY (requiere cuenta).
 - Árboles y rocas con más detalle (Poly Haven tiene modelos CC0), mapas de normales en el terreno (ya descargado `senda_n.webp`, sin usar), HDRI de cielo.

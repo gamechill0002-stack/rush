@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>ANDES RUSH – Descenso extremo</title>
+<title>ANDES PERÚ – Descenso extremo</title>
 <meta name="description" content="Juego de descenso en bicicleta de montaña para el televisor. Tu celular es el control.">
 <meta name="theme-color" content="#0b1020">
 <style>
@@ -33,7 +33,7 @@ html,body{width:100%;height:100%;overflow:hidden;background:#0b1020;color:#fff;f
 .slot b{display:block;font-size:calc(var(--u)*2.8);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .slot small{font-size:calc(var(--u)*1.9);opacity:.8}
 .slot.on{opacity:1;border:calc(var(--u)*.4) solid var(--c);background:rgba(10,14,30,.88)}.slot.on i{opacity:1;box-shadow:0 0 calc(var(--u)*2) var(--c)}
-.track{flex:none;width:calc(var(--u)*46);border-radius:calc(var(--u)*2);padding:calc(var(--u)*1.8) calc(var(--u)*2.2);background:rgba(10,14,30,.88);border:calc(var(--u)*.4) solid #ffd21f}
+.track{flex:none;margin-bottom:calc(var(--u)*6);width:calc(var(--u)*46);border-radius:calc(var(--u)*2);padding:calc(var(--u)*1.8) calc(var(--u)*2.2);background:rgba(10,14,30,.88);border:calc(var(--u)*.4) solid #ffd21f}
 .track small{font-size:calc(var(--u)*1.8);text-transform:uppercase;letter-spacing:.12em;color:#ffd21f;font-weight:800}
 .track b{display:block;font:italic 900 calc(var(--u)*4)/1.05 "Arial Black",Arial,sans-serif;margin:calc(var(--u)*.4) 0}
 .track span{font-size:calc(var(--u)*2)}
@@ -50,10 +50,10 @@ body.racing #net.on{display:none}
 .v-pos{position:absolute;left:calc(var(--u)*3*var(--k));top:calc(var(--u)*2.4*var(--k));font:italic 900 calc(var(--u)*11*var(--k))/1 "Arial Black",Impact,Arial,sans-serif;text-shadow:0 calc(var(--u)*.5) 0 rgba(0,0,0,.55)}
 .v-pos b::after{content:"º";font-size:.5em;vertical-align:top}.v-pos small{font-size:.34em;opacity:.9;margin-left:.2em}
 .v-name{position:absolute;left:calc(var(--u)*3*var(--k));top:calc(var(--u)*14.5*var(--k));background:var(--c);color:#06101e;font-weight:900;font-size:calc(var(--u)*2.3*var(--k));padding:calc(var(--u)*.4*var(--k)) calc(var(--u)*1.4*var(--k));border-radius:calc(var(--u)*1*var(--k));transform:skewX(-8deg)}
-.v-spd{position:absolute;right:calc(var(--u)*3*var(--k));bottom:calc(var(--u)*8.5*var(--k));text-align:right;font:italic 900 calc(var(--u)*8*var(--k))/1 "Arial Black",Impact,Arial,sans-serif;text-shadow:0 calc(var(--u)*.4) 0 rgba(0,0,0,.55)}
+.v-spd{position:absolute;left:calc(var(--u)*3*var(--k));bottom:calc(var(--u)*8.5*var(--k));text-align:left;font:italic 900 calc(var(--u)*8*var(--k))/1 "Arial Black",Impact,Arial,sans-serif;text-shadow:0 calc(var(--u)*.4) 0 rgba(0,0,0,.55)}
 .v-spd small{font-size:.3em;margin-left:.25em}
 .v-time{position:absolute;right:calc(var(--u)*3*var(--k));top:calc(var(--u)*2.6*var(--k));font:900 calc(var(--u)*3.6*var(--k))/1 "Arial Black",Arial,sans-serif;font-variant-numeric:tabular-nums;text-shadow:0 2px 6px rgba(0,0,0,.6)}
-.v-adr{position:absolute;right:calc(var(--u)*3*var(--k));bottom:calc(var(--u)*3*var(--k));width:calc(var(--u)*34*var(--k));height:calc(var(--u)*3.6*var(--k));border-radius:calc(var(--u)*2);background:rgba(8,12,26,.7);border:calc(var(--u)*.3) solid rgba(255,255,255,.5);overflow:hidden;transform:skewX(-12deg)}
+.v-adr{position:absolute;left:calc(var(--u)*3.6*var(--k));bottom:calc(var(--u)*3*var(--k));width:calc(var(--u)*34*var(--k));height:calc(var(--u)*3.6*var(--k));border-radius:calc(var(--u)*2);background:rgba(8,12,26,.7);border:calc(var(--u)*.3) solid rgba(255,255,255,.5);overflow:hidden;transform:skewX(-12deg)}
 .v-adr i{position:absolute;left:0;top:0;bottom:0;width:30%;background:linear-gradient(90deg,#ff8a1f,#ffd21f)}
 .v-adr span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:900 calc(var(--u)*1.9*var(--k))/1 Arial,sans-serif;letter-spacing:.2em;color:#fff;text-shadow:0 1px 3px #000;opacity:.5}
 .v-adr.rdy span{opacity:1}.v-adr.go{border-color:#ffd21f;box-shadow:0 0 calc(var(--u)*3) #ff8a1f}.v-adr.go i{background:linear-gradient(90deg,#ff3d6e,#ffd21f)}
@@ -90,7 +90,7 @@ body.racing #net.on{display:none}
 <div id="lobby" class="hid">
   <div class="l-top">
     <div>
-      <div class="logo">ANDES<b>RUSH</b></div>
+      <div class="logo">ANDES<b>PERÚ</b></div>
       <div class="tag">Descenso extremo en bici de montaña. Hasta 4 jugadores en este televisor.</div>
       <div class="steps"><span><i>1</i>Escanea el código con la cámara de tu celular</span><span><i>2</i>Tu celular se convierte en el control</span><span><i>3</i>Invita a tus amigos: cada uno con su celular</span></div>
     </div>
@@ -102,7 +102,7 @@ body.racing #net.on{display:none}
 </div>
 <div id="results" class="hid"><div class="res"><h2>RESULTADOS<small id="res-track"></small></h2><table><tbody id="res-body"></tbody></table><p>Toca <b>INICIAR</b> en el control para correr en <b id="res-next"></b></p></div></div>
 <div id="toast"></div><div id="net">Conectando…</div><div id="dbg"></div>
-<div id="load">Cargando ANDES RUSH…</div>
-<script>window.RUSH_BUILD="12280317";if(typeof globalThis==="undefined")window.globalThis=window;</script>
-<script src="tv.js?v=12280317"></script>
+<div id="load">Cargando ANDES PERÚ…</div>
+<script>window.RUSH_BUILD="12280350";if(typeof globalThis==="undefined")window.globalThis=window;</script>
+<script src="tv.js?v=12280350"></script>
 </body></html>

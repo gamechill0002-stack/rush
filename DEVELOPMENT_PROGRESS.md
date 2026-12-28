@@ -42,6 +42,11 @@ Ver `CREDITOS.md` (texturas Poly Haven CC0; música de 1917 en dominio público)
 - Cámara de inspección para pruebas: `rush.S.dbgCam = [giro, distancia, altura]`; hoja de capturas con `test/t11.py`.
 - Límites reales: el cuerpo base es estilizado (no llega a un humano tipo GTA V); sin rostro ni cabello visibles; la ropa no tiene arrugas ni simulación; los edificios y la ciudad nocturna siguen sin rehacer; los bordes de las prendas siguen la malla.
 
+## Avance 28/12, 06:50
+- Costa Verde y Miraflores: torres sobre el acantilado (`th.skyline`), vallas de carrera con colores de patrocinio ficticio por tramos (`geos.valla`).
+- Barrios Altos: sin círculos de luz en el piso; halo pequeño por farol; más luz ambiental para que se vean las fachadas.
+- Netlify: quedan ~15 créditos (una publicación). Si se agotan, usar el respaldo de GitHub Pages hasta que se renueven.
+
 ## Recursos pendientes (no conseguidos todavía)
 - **Ciclista humano con esqueleto (glTF/GLB, 8–15 mil triángulos, rig humanoide, texturas 1K–2K)** y **bici de descenso detallada (GLB)** con licencia para uso comercial. El modelo actual está hecho por código: es un paso intermedio, no el resultado final. Opciones a evaluar: Quaternius Universal Base Characters (CC0), Mixamo (requiere cuenta de Adobe del usuario), Sketchfab CC-BY (requiere cuenta).
 - Árboles y rocas con más detalle (Poly Haven tiene modelos CC0), mapas de normales en el terreno (ya descargado `senda_n.webp`, sin usar), HDRI de cielo.

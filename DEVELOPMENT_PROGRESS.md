@@ -83,6 +83,7 @@ Pedido del dueño tras probar en su televisor LG (video: ~10 cuadros por segundo
 - 09:30: árbol de ciudad nuevo (copa irregular de 8 macizos deformados, ramas) y autos estacionados junto a la vereda en zonas urbanas (`auto_p`, fuera de la pista, sin choque).
 - 10:15: veredas con foto de adoquín (`tex/vereda.webp`, peso `wt` en zonas calle/avenida/cerro), rocas nuevas (bloque irregular con grietas), copas de árbol más claras, autos con cabina inclinada.
 - 10:40: sedán con silueta real (perfil lateral extruido, lunas oscuras, aros) para tráfico y estacionados; luz de atardecer en Miraflores y Cañón Rojo (sol bajo naranja `light`/`lightI`, relleno frío `amb`/`ambI`, sombras largas).
+- 11:00: torres de Miraflores como edificios de concreto pintado con balcones corridos (celda 0 del atlas reprocesada + losas por piso); ladrillo de Comas en tono arcilla; arbustos con follaje; luz propia por pista (Costa Verde, Comas, Cordillera, Selva: sol más fuerte, relleno más frío); rivales a más de 9 m animan cada dos cuadros y a más de 26 m no proyectan sombra.
 - Pendiente de realismo: modelos 3D reales de autos, palmeras, vegetación y rocas de montaña, luz; fachadas de estilo limeño.
 
 ## Recursos pendientes (no conseguidos todavía)

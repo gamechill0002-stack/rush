@@ -13,6 +13,17 @@
 - Los archivos se limpiaron (ruido de aguja, volumen) y se convirtieron a MP3 mono de 64 kbps. Los originales están en `Descargas` con los nombres `andesperu_condor_pasa_1917.mp3` y `andesperu_huayno_peruano_1917.mp3`.
 - La base rítmica de las carreras y todos los efectos se generan por código (obra propia).
 
+## Texturas de terreno
+
+| Archivo | Recurso original | Autor | Licencia |
+|---|---|---|---|
+| `tex/senda.webp` | rocky_trail | Poly Haven | CC0 |
+| `tex/pasto.webp` | aerial_grass_rock | Poly Haven | CC0 |
+| `tex/nieve.webp` | snow_02 | Poly Haven | CC0 |
+| `tex/roca.webp` | cliff_side | Poly Haven | CC0 |
+
+Fuente y licencia: https://polyhaven.com/license (todo el catálogo es CC0, uso comercial libre). Se redujeron a 1024 px y se convirtieron a mapas de detalle en WebP.
+
 ## Código y gráficos
 
 - Juego, pistas, personajes, vehículos y edificios: obra propia, generados por código.

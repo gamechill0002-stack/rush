@@ -67,7 +67,8 @@ body.racing #net.on{display:none}
 .v-fin b{font-size:2.4em;color:#fff}.v-fin small{font-size:.5em;color:#fff;font-style:normal}
 .v-lines{position:absolute;inset:0;opacity:0;transition:opacity .25s;background:repeating-conic-gradient(from 0deg at 50% 46%,rgba(255,255,255,0) 0deg 5deg,rgba(255,255,255,.13) 5.4deg 6deg);-webkit-mask-image:radial-gradient(circle at 50% 46%,transparent 34%,#000 78%);mask-image:radial-gradient(circle at 50% 46%,transparent 34%,#000 78%)}
 .v-lines.on{opacity:1}
-#count{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;font:italic 900 calc(var(--u)*36)/1 "Arial Black",Impact,Arial,sans-serif;color:#fff;text-shadow:0 calc(var(--u)*1) 0 rgba(0,0,0,.5);pointer-events:none;opacity:0}
+.v-cnt{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:italic 900 calc(var(--u)*24*var(--k))/1 "Arial Black",Impact,Arial,sans-serif;color:#fff;text-shadow:0 calc(var(--u)*.6) 0 rgba(0,0,0,.5);pointer-events:none;opacity:0}.v-cnt.go{animation:cnt .9s ease-out both}.v-cnt.ya{color:#ffd21f}
+#count{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;font:italic 900 calc(var(--u)*24)/1 "Arial Black",Impact,Arial,sans-serif;color:#fff;text-shadow:0 calc(var(--u)*1) 0 rgba(0,0,0,.5);pointer-events:none;opacity:0}
 #count.go{animation:cnt .9s ease-out both}#count.ya{color:#ffd21f}
 @keyframes cnt{0%{opacity:0;transform:scale(2.2)}18%{opacity:1;transform:scale(1)}75%{opacity:1}100%{opacity:0;transform:scale(.8)}}
 /* resultados */
@@ -105,6 +106,6 @@ body.racing #net.on{display:none}
 <div id="results" class="hid"><div class="res"><h2>RESULTADOS<small id="res-track"></small></h2><table><tbody id="res-body"></tbody></table><p>Toca <b>INICIAR</b> en el control para correr en <b id="res-next"></b></p></div></div>
 <div id="toast"></div><div id="net">Conectando…</div><div id="dbg"></div>
 <div id="load">Cargando ANDES PERÚ…</div>
-<script>window.RUSH_BUILD="12280435";if(typeof globalThis==="undefined")window.globalThis=window;</script>
-<script src="tv.js?v=12280435"></script>
+<script>window.RUSH_BUILD="12280504";if(typeof globalThis==="undefined")window.globalThis=window;</script>
+<script src="tv.js?v=12280504"></script>
 </body></html>

@@ -42,6 +42,8 @@ html,body{width:100%;height:100%;overflow:hidden;background:#0b1020;color:#fff;f
 #net{position:fixed;right:calc(var(--u)*2);top:calc(var(--u)*1.4);font-size:calc(var(--u)*1.7);opacity:.85;z-index:5}#net.err{color:#ff8a8a;opacity:1;font-weight:700}
 body.racing #net.on{display:none}
 #tune{position:absolute;left:calc(var(--u)*7);bottom:calc(var(--u)*3.6);font-size:calc(var(--u)*1.8);font-weight:700;color:#ffd21f;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+#sndwarn{position:fixed;left:50%;top:calc(var(--u)*1.2);transform:translateX(-50%);z-index:30;background:#ffd21f;color:#111;font:900 calc(var(--u)*2.3)/1.2 Arial,sans-serif;padding:calc(var(--u)*1) calc(var(--u)*2.4);border-radius:calc(var(--u)*1.2);box-shadow:0 6px 24px rgba(0,0,0,.45);white-space:nowrap}#sndwarn.hid{display:none}body.racing #sndwarn{font-size:calc(var(--u)*1.4);padding:calc(var(--u)*.5) calc(var(--u)*1.2);opacity:.85}
+#wake{position:fixed;right:0;bottom:0;width:10px;height:6px;opacity:.02;pointer-events:none;z-index:1}
 #snd{position:absolute;left:calc(var(--u)*7);bottom:calc(var(--u)*1.3);font-size:calc(var(--u)*1.7);opacity:.8}
 /* carrera */
 #views{position:fixed;inset:0;pointer-events:none}
@@ -110,12 +112,14 @@ body.racing .v-name{animation:tagout .6s 7s forwards}@keyframes tagout{to{opacit
   </div>
   <div id="lob-go"></div>
   <div class="l-bot"><div id="slots"></div><div class="track"><small>Pista <span id="tr-n"></span> · cámbiala con ◀ ▶ en tu control</small><b id="tr-name"></b><span id="tr-sub"></span></div></div>
+  <div id="sndwarn" class="hid">🔊 Para oír la música y los efectos, presiona <b>OK</b> en el control remoto del televisor</div>
   <div id="snd">Sonido: presiona OK en el control remoto del televisor para activarlo</div>
   <div id="tune"></div>
 </div>
 <div id="results" class="hid"><div class="res"><h2>RESULTADOS<small id="res-track"></small></h2><table><tbody id="res-body"></tbody></table><p>Toca <b>INICIAR</b> en el control para correr en <b id="res-next"></b></p></div></div>
 <div id="toast"></div><div id="net">Conectando…</div><div id="dbg"></div>
 <div id="load">Cargando ANDES PERÚ…</div>
-<script>window.RUSH_BUILD="12281315";if(typeof globalThis==="undefined")window.globalThis=window;</script>
-<script src="tv.js?v=12281315"></script>
+<script>window.RUSH_BUILD="12281323";if(typeof globalThis==="undefined")window.globalThis=window;</script>
+<script src="tv.js?v=12281323"></script>
+<video id="wake" muted loop playsinline autoplay preload="auto" src="despierta.mp4"></video>
 </body></html>

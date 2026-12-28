@@ -68,6 +68,12 @@ Pedido del dueño tras probar en su televisor LG (video: ~10 cuadros por segundo
 - **Televisor (gráficos bajo)**: de ~380 a ~140 dibujos por cuadro en Costa Verde: rivales a más de 9 m como una sola malla fija (`addLod`), piezas fijas sin recalcular posición y ocultas por distancia (`lowPrep/lowCullStep`), árboles a menor distancia, carros y armas lejanos ocultos, distancia de dibujo adaptable (`S.dk`). El reloj del juego ya no se frena a 20 cuadros/s (tope de `dt` 0.1 s). La resolución ya no baja si bajarla no mejora (límite del procesador). La sala muestra «Última carrera: N cuadros/s · dibujos · escala · tarjeta» para diagnosticar.
 - Sin medir todavía en el televisor real.
 
+## Sonido, pantalla despierta y gráficos desde el celular (28/12, 08:40)
+- Sonido en el televisor: el navegador exige una pulsación en el propio televisor. Ahora se intenta activar solo al cargar y cada medio segundo; si sigue bloqueado sale un aviso amarillo grande («presiona OK en el control remoto») y el celular también lo dice. Cualquier tecla o clic en el televisor lo activa.
+- Pantalla despierta: `keepAwake()` pide el bloqueo de pantalla del navegador (`navigator.wakeLock`) y reproduce `despierta.mp4` (video mudo de 9 KB en bucle, casi invisible) para que el televisor no active el protector. Sin confirmar en el LG del dueño.
+- Calidad gráfica desde el celular del Jugador 1 (botón «Gráficos» en la sala; orden `q`): bajo → medio → alto; el televisor recarga y conserva el código de sala.
+- Toques cortos: los botones del mando se mantienen 140 ms como mínimo y el teclado 90 ms.
+
 ## Recursos pendientes (no conseguidos todavía)
 - **Ciclista humano con esqueleto (glTF/GLB, 8–15 mil triángulos, rig humanoide, texturas 1K–2K)** y **bici de descenso detallada (GLB)** con licencia para uso comercial. El modelo actual está hecho por código: es un paso intermedio, no el resultado final. Opciones a evaluar: Quaternius Universal Base Characters (CC0), Mixamo (requiere cuenta de Adobe del usuario), Sketchfab CC-BY (requiere cuenta).
 - Árboles y rocas con más detalle (Poly Haven tiene modelos CC0), mapas de normales en el terreno (ya descargado `senda_n.webp`, sin usar), HDRI de cielo.

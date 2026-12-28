@@ -32,7 +32,8 @@ html,body{position:fixed;inset:0;width:100%;height:100%;overflow:hidden;-webkit-
 .steer{grid-row:2/4;font-size:clamp(40px,16vh,90px);background:#22305c}.steer.l{grid-column:1}.steer.r{grid-column:2}
 #k-brake{grid-column:4;grid-row:2;background:#5a2130}#k-atk{grid-column:5;grid-row:2;background:#6a3a12}
 #k-jump{grid-column:4/6;grid-row:3;background:#1466c4}
-#k-turbo{grid-column:6;grid-row:2/4;background:#3a2a12;color:#ffd21f}
+#k-turbo{grid-column:6;grid-row:2;background:#3a2a12;color:#ffd21f}
+#k-ped{grid-column:6;grid-row:3;background:#0f6b3a;color:#fff;font-size:34px;position:relative;overflow:hidden}#k-ped small{font-size:11px}#k-ped i{position:absolute;left:0;bottom:0;height:9px;width:0;background:linear-gradient(90deg,#39d98a,#eaff5a);transition:width .12s}
 #k-turbo.rdy{background:#a85a00;color:#fff}#adr{position:absolute;left:0;bottom:0;height:9px;width:0;background:linear-gradient(90deg,#ff8a1f,#ffd21f)}
 #b-tilt,#b-q{font-size:12px!important}
 body.tilt .steer{opacity:.35}
@@ -59,10 +60,11 @@ body.tilt .steer{opacity:.35}
   <button class="k" id="k-brake" data-k="brake">FRENO</button><button class="k" id="k-atk" data-k="atk">GOLPE</button>
   <button class="k" id="k-jump" data-k="jump">SALTO<small>en el aire: truco</small></button>
   <button class="k" id="k-turbo" data-k="turbo">TURBO<small>mantén presionado</small><i id="adr"></i></button>
+  <button class="k" id="k-ped">✕<small>toca rápido para pedalear más</small><i id="pwb"></i></button>
   <div id="aim" class="hid"><div id="a-pad"><span>DESLIZA EL DEDO AQUÍ<br>PARA MOVER LA MIRA</span><em></em></div><button class="k" id="a-fire" data-k="atk">DISPARAR</button><button class="k" id="a-back" data-k="jump">VOLVER A SENTARSE</button></div>
-  <div id="keys">Teclado: ← → girar · ↑ turbo · ↓ freno · Espacio salto y truco · X golpe o apuntar y disparar (flechas mueven la mira, Espacio vuelve a sentarse) · Enter iniciar</div>
+  <div id="keys">Teclado: C pedalear (rápido = más velocidad) · ← → girar · ↑ turbo · ↓ freno · Espacio salto y truco · X golpe o apuntar y disparar (flechas mueven la mira, Espacio vuelve a sentarse) · Enter iniciar</div>
 </div>
 <div id="rot">Gira tu celular<br>para jugar en horizontal</div>
 <script>if(typeof globalThis==="undefined")window.globalThis=window;</script>
-<script src="control.js?v=12281323"></script>
+<script src="control.js?v=12281340"></script>
 </body></html>

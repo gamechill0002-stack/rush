@@ -74,6 +74,14 @@ Pedido del dueño tras probar en su televisor LG (video: ~10 cuadros por segundo
 - Calidad gráfica desde el celular del Jugador 1 (botón «Gráficos» en la sala; orden `q`): bajo → medio → alto; el televisor recarga y conserva el código de sala.
 - Toques cortos: los botones del mando se mantienen 140 ms como mínimo y el teclado 90 ms.
 
+## Bocina, pedaleo con X, cámara alta y fachadas con fotos (28/12, 09:15)
+- Botón de bocina en el televisor junto al QR (`#b-snd`): enciende o silencia (`sfx.mute`); reemplaza al aviso amarillo.
+- Mando: el botón TURBO se dividió; abajo está «✕»: la fuerza de pedaleo (`inp.pw`, 0–1) sale de los toques por segundo (5–6 por segundo = máximo). Sin tocar se avanza lento (42 % de fuerza, 52 % de velocidad máxima). Teclado: tecla C.
+- Cámara: más alta (2.95 m) y un poco más atrás, mirando más adelante, para ver el camino.
+- Optimización de distancia y piezas fijas activada en todos los niveles gráficos (antes solo en bajo).
+- Realismo de ciudad: fachadas con fotos reales (atlas `tex/ciudad.webp` de ambientCG, CC0) en Miraflores, Barrios Altos, Comas y laderas (`wallBox`, `withWall`, material `matF`); asfalto con foto (`tex/asfalto.webp`) en pistas de ciudad.
+- Pendiente de realismo: árboles y palmeras, veredas, autos estacionados, vegetación, luz; aplicar a montaña.
+
 ## Recursos pendientes (no conseguidos todavía)
 - **Ciclista humano con esqueleto (glTF/GLB, 8–15 mil triángulos, rig humanoide, texturas 1K–2K)** y **bici de descenso detallada (GLB)** con licencia para uso comercial. El modelo actual está hecho por código: es un paso intermedio, no el resultado final. Opciones a evaluar: Quaternius Universal Base Characters (CC0), Mixamo (requiere cuenta de Adobe del usuario), Sketchfab CC-BY (requiere cuenta).
 - Árboles y rocas con más detalle (Poly Haven tiene modelos CC0), mapas de normales en el terreno (ya descargado `senda_n.webp`, sin usar), HDRI de cielo.

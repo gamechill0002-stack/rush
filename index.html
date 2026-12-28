@@ -61,7 +61,8 @@ body.racing #net.on{display:none}
 .v-prog{position:absolute;left:28%;right:28%;top:calc(var(--u)*3.4*var(--k));height:calc(var(--u)*.8*var(--k));border-radius:9px;background:rgba(8,12,26,.6);box-shadow:0 0 0 calc(var(--u)*.2) rgba(255,255,255,.4)}
 .v-prog i{position:absolute;top:50%;width:calc(var(--u)*1.6*var(--k));height:calc(var(--u)*1.6*var(--k));margin:calc(var(--u)*-.8*var(--k)) 0 0 calc(var(--u)*-.8*var(--k));border-radius:50%;border:calc(var(--u)*.25) solid #0b1020}
 .v-prog i.me{width:calc(var(--u)*2.6*var(--k));height:calc(var(--u)*2.6*var(--k));margin:calc(var(--u)*-1.3*var(--k)) 0 0 calc(var(--u)*-1.3*var(--k));border-color:#fff;z-index:2}
-.v-msg{position:absolute;left:0;right:0;top:24%;text-align:center;font:italic 900 calc(var(--u)*5.4*var(--k))/1.1 "Arial Black",Impact,Arial,sans-serif;text-shadow:0 calc(var(--u)*.45) 0 rgba(0,0,0,.6);opacity:0;transform:scale(.6);transition:opacity .15s,transform .2s cubic-bezier(.2,1.6,.4,1)}
+body.racing .v-name{animation:tagout .6s 7s forwards}@keyframes tagout{to{opacity:0}}
+.v-msg{position:absolute;left:0;right:0;top:17%;text-align:center;font:italic 900 calc(var(--u)*3.6*var(--k))/1.1 "Arial Black",Impact,Arial,sans-serif;text-shadow:0 calc(var(--u)*.45) 0 rgba(0,0,0,.6);opacity:0;transform:scale(.6);transition:opacity .15s,transform .2s cubic-bezier(.2,1.6,.4,1)}
 .v-msg.on{opacity:1;transform:scale(1) skewX(-6deg)}.v-msg.good{color:#ffd21f}.v-msg.bad{color:#ff5a6e}
 .v-fin{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(8,12,26,.45);font:italic 900 calc(var(--u)*7*var(--k))/1 "Arial Black",Impact,Arial,sans-serif;color:#ffd21f;text-shadow:0 calc(var(--u)*.5) 0 rgba(0,0,0,.6)}
 .v-fin b{font-size:2.4em;color:#fff}.v-fin small{font-size:.5em;color:#fff;font-style:normal}
@@ -106,6 +107,6 @@ body.racing #net.on{display:none}
 <div id="results" class="hid"><div class="res"><h2>RESULTADOS<small id="res-track"></small></h2><table><tbody id="res-body"></tbody></table><p>Toca <b>INICIAR</b> en el control para correr en <b id="res-next"></b></p></div></div>
 <div id="toast"></div><div id="net">Conectando…</div><div id="dbg"></div>
 <div id="load">Cargando ANDES PERÚ…</div>
-<script>window.RUSH_BUILD="12280527";if(typeof globalThis==="undefined")window.globalThis=window;</script>
-<script src="tv.js?v=12280527"></script>
+<script>window.RUSH_BUILD="12281131";if(typeof globalThis==="undefined")window.globalThis=window;</script>
+<script src="tv.js?v=12281131"></script>
 </body></html>

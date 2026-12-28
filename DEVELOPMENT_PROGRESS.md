@@ -35,6 +35,13 @@ Ver `CREDITOS.md` (texturas Poly Haven CC0; música de 1917 en dominio público)
 - Polvo de las llantas (partículas según velocidad, frenada, turbo, aterrizaje y caída; menos en asfalto) en `tv.js`.
 - Pinos nuevos de seis faldones dentados en `mundo.js`.
 
+## Actualización gráfica 2.0 (28/12, mañana) – respaldo `respaldo/2026-12-28_antes-grafica-2.zip`
+- Fase A (parcial): cuerpos hombre y mujer de Quaternius a resolución completa (12 300 triángulos), adelgazados a proporción atlética; **prendas con volumen** generadas al cargar (camiseta corta, jersey largo, casaca, short, pantalón, cargo, protecciones) como mallas propias sobre el esqueleto; el cuerpo tapado no se dibuja. **Casco integral nuevo** (carcasa con abertura, mentonera, visera, antiparras, correa, ventilaciones). Ocho atuendos distintos (`OUTFITS` en `ciclista.js`): Urban Rider, Perú Extremo, Street Downhill, Freeride, Rider femenina y tres más.
+- Fase D (parcial): los rivales a menos de 2.7 m de la cámara se ocultan solo en esa vista; etiqueta del jugador se apaga a los 7 s; mensajes más pequeños y breves.
+- Costa Verde (parcial): océano con sombreador propio (normales animadas, Fresnel, brillo del sol, bruma), palmeras de hojas arqueadas, acantilado con textura de roca y estratos, colores menos saturados.
+- Cámara de inspección para pruebas: `rush.S.dbgCam = [giro, distancia, altura]`; hoja de capturas con `test/t11.py`.
+- Límites reales: el cuerpo base es estilizado (no llega a un humano tipo GTA V); sin rostro ni cabello visibles; la ropa no tiene arrugas ni simulación; los edificios y la ciudad nocturna siguen sin rehacer; los bordes de las prendas siguen la malla.
+
 ## Recursos pendientes (no conseguidos todavía)
 - **Ciclista humano con esqueleto (glTF/GLB, 8–15 mil triángulos, rig humanoide, texturas 1K–2K)** y **bici de descenso detallada (GLB)** con licencia para uso comercial. El modelo actual está hecho por código: es un paso intermedio, no el resultado final. Opciones a evaluar: Quaternius Universal Base Characters (CC0), Mixamo (requiere cuenta de Adobe del usuario), Sketchfab CC-BY (requiere cuenta).
 - Árboles y rocas con más detalle (Poly Haven tiene modelos CC0), mapas de normales en el terreno (ya descargado `senda_n.webp`, sin usar), HDRI de cielo.
@@ -44,7 +51,7 @@ Ver `CREDITOS.md` (texturas Poly Haven CC0; música de 1917 en dominio público)
 - Textura estirada en paredes muy empinadas del relieve lejano (falta proyección triplanar).
 - Pinos, cactus y rocas siguen siendo de baja resolución.
 - No hay menú de opciones en el mando (la calidad se cambia con la tecla G o `?q=`).
-- Conflicto de diseño por resolver con el dueño: tráfico imprudente en Lima (pedido el 27/12) frente a "rutas cerradas con barreras y público" (documento del 28/12). Por ahora se conserva el tráfico.
+- Decidido por el dueño (28/12): el tráfico imprudente de las pistas de Lima se mantiene.
 
 ## Próximas tareas
 1. Medir en el televisor real y en pantalla dividida; ajustar calidades.

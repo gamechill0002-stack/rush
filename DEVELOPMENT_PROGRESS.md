@@ -47,6 +47,11 @@ Ver `CREDITOS.md` (texturas Poly Haven CC0; música de 1917 en dominio público)
 - Barrios Altos: sin círculos de luz en el piso; halo pequeño por farol; más luz ambiental para que se vean las fachadas.
 - Netlify: quedan ~15 créditos (una publicación). Si se agotan, usar el respaldo de GitHub Pages hasta que se renueven.
 
+## Avance 28/12, 07:00 (bloques ciudad nocturna + Costa Verde, elegidos por el dueño)
+- `urbe.js`: carteles de negocios ficticios y vitrinas iluminadas (una textura atlas, una sola malla), señales "META 500 m / 250 m", banderines rojos y blancos de lado a lado, cables entre postes, bancas, papeleras y rocas en la orilla.
+- Sin hacer: público (no hay modelos de personas vestidas), fachadas con relieve real, veredas detalladas, vehículos estacionados.
+- Netlify quedó sin créditos tras esta publicación: usar GitHub Pages hasta que se renueven.
+
 ## Recursos pendientes (no conseguidos todavía)
 - **Ciclista humano con esqueleto (glTF/GLB, 8–15 mil triángulos, rig humanoide, texturas 1K–2K)** y **bici de descenso detallada (GLB)** con licencia para uso comercial. El modelo actual está hecho por código: es un paso intermedio, no el resultado final. Opciones a evaluar: Quaternius Universal Base Characters (CC0), Mixamo (requiere cuenta de Adobe del usuario), Sketchfab CC-BY (requiere cuenta).
 - Árboles y rocas con más detalle (Poly Haven tiene modelos CC0), mapas de normales en el terreno (ya descargado `senda_n.webp`, sin usar), HDRI de cielo.

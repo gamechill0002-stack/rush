@@ -42,7 +42,9 @@ html,body{width:100%;height:100%;overflow:hidden;background:#0b1020;color:#fff;f
 #net{position:fixed;right:calc(var(--u)*2);top:calc(var(--u)*1.4);font-size:calc(var(--u)*1.7);opacity:.85;z-index:5}#net.err{color:#ff8a8a;opacity:1;font-weight:700}
 body.racing #net.on{display:none}
 #tune{position:absolute;left:calc(var(--u)*7);bottom:calc(var(--u)*3.6);font-size:calc(var(--u)*1.8);font-weight:700;color:#ffd21f;text-shadow:0 2px 8px rgba(0,0,0,.6)}
-#sndwarn{position:fixed;left:50%;top:calc(var(--u)*1.2);transform:translateX(-50%);z-index:30;background:#ffd21f;color:#111;font:900 calc(var(--u)*2.3)/1.2 Arial,sans-serif;padding:calc(var(--u)*1) calc(var(--u)*2.4);border-radius:calc(var(--u)*1.2);box-shadow:0 6px 24px rgba(0,0,0,.45);white-space:nowrap}#sndwarn.hid{display:none}body.racing #sndwarn{font-size:calc(var(--u)*1.4);padding:calc(var(--u)*.5) calc(var(--u)*1.2);opacity:.85}
+#b-snd{position:fixed;right:calc(var(--u)*55.5);top:calc(var(--u)*5);z-index:30;width:calc(var(--u)*9);height:calc(var(--u)*9);border-radius:50%;border:calc(var(--u)*.4) solid #111;background:#ffd21f;color:#111;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 6px 22px rgba(0,0,0,.5);padding:0}#b-snd svg{width:58%;height:58%}#b-snd span{font:900 calc(var(--u)*1.05)/1 Arial,sans-serif;letter-spacing:.06em}
+#b-snd .x{display:none}#b-snd.off{background:#2a2f3a;color:#cfd3da;border-color:#ff2a1a;animation:sndp 1s infinite alternate}#b-snd.off .x{display:block}#b-snd.off .w{display:none}#b-snd:focus{outline:calc(var(--u)*.5) solid #fff}@keyframes sndp{to{transform:scale(1.08)}}
+body.racing #b-snd{width:calc(var(--u)*4.2);height:calc(var(--u)*4.2);right:calc(var(--u)*1.2);top:calc(var(--u)*7);opacity:.8;animation:none}body.racing #b-snd span{display:none}
 #wake{position:fixed;right:0;bottom:0;width:10px;height:6px;opacity:.02;pointer-events:none;z-index:1}
 #snd{position:absolute;left:calc(var(--u)*7);bottom:calc(var(--u)*1.3);font-size:calc(var(--u)*1.7);opacity:.8}
 /* carrera */
@@ -112,14 +114,14 @@ body.racing .v-name{animation:tagout .6s 7s forwards}@keyframes tagout{to{opacit
   </div>
   <div id="lob-go"></div>
   <div class="l-bot"><div id="slots"></div><div class="track"><small>Pista <span id="tr-n"></span> · cámbiala con ◀ ▶ en tu control</small><b id="tr-name"></b><span id="tr-sub"></span></div></div>
-  <div id="sndwarn" class="hid">🔊 Para oír la música y los efectos, presiona <b>OK</b> en el control remoto del televisor</div>
-  <div id="snd">Sonido: presiona OK en el control remoto del televisor para activarlo</div>
+  <button id="b-snd" class="off" aria-label="Sonido"><svg viewBox="0 0 48 48"><path d="M6 18h9l11-9v30l-11-9H6z" fill="currentColor"/><path class="w" d="M32 17c3 3 3 11 0 14M36 12c6 6 6 18 0 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/><path class="x" d="M7 7l34 34" fill="none" stroke="#ff2a1a" stroke-width="5" stroke-linecap="round"/></svg><span>SONIDO</span></button>
+  <div id="snd">Sonido: botón de la bocina (arriba, junto al código QR)</div>
   <div id="tune"></div>
 </div>
 <div id="results" class="hid"><div class="res"><h2>RESULTADOS<small id="res-track"></small></h2><table><tbody id="res-body"></tbody></table><p>Toca <b>INICIAR</b> en el control para correr en <b id="res-next"></b></p></div></div>
 <div id="toast"></div><div id="net">Conectando…</div><div id="dbg"></div>
 <div id="load">Cargando ANDES PERÚ…</div>
-<script>window.RUSH_BUILD="12281323";if(typeof globalThis==="undefined")window.globalThis=window;</script>
-<script src="tv.js?v=12281323"></script>
+<script>window.RUSH_BUILD="12281333";if(typeof globalThis==="undefined")window.globalThis=window;</script>
+<script src="tv.js?v=12281333"></script>
 <video id="wake" muted loop playsinline autoplay preload="auto" src="despierta.mp4"></video>
 </body></html>

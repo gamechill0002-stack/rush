@@ -62,6 +62,13 @@ body.racing #net.on{display:none}
 .v-prog i{position:absolute;top:50%;width:calc(var(--u)*1.6*var(--k));height:calc(var(--u)*1.6*var(--k));margin:calc(var(--u)*-.8*var(--k)) 0 0 calc(var(--u)*-.8*var(--k));border-radius:50%;border:calc(var(--u)*.25) solid #0b1020}
 .v-prog i.me{width:calc(var(--u)*2.6*var(--k));height:calc(var(--u)*2.6*var(--k));margin:calc(var(--u)*-1.3*var(--k)) 0 0 calc(var(--u)*-1.3*var(--k));border-color:#fff;z-index:2}
 .v-gun{position:absolute;right:calc(var(--u)*3*var(--k));bottom:calc(var(--u)*4*var(--k));font:italic 900 calc(var(--u)*2.6*var(--k))/1 "Arial Black",Impact,Arial,sans-serif;color:#ff4a3a;text-shadow:0 2px 0 rgba(0,0,0,.6);letter-spacing:.04em}
+.v-scope{display:none;position:absolute;inset:0;pointer-events:none}.v-scope.on{display:block}
+.v-scope.sc{background:radial-gradient(circle closest-side at 50% 50%,transparent 0,transparent 80%,rgba(0,0,0,.94) 82%,#000 100%)}
+.v-scope.rd{background:radial-gradient(circle closest-side at 50% 50%,transparent 0,transparent 96%,rgba(0,0,0,.55) 118%,rgba(0,0,0,.7) 200%)}
+.v-scope i,.v-scope u{position:absolute;background:#0b0b0b}.v-scope i{left:50%;top:9%;bottom:9%;width:2px;margin-left:-1px}.v-scope u{top:50%;left:50%;height:2px;margin-top:-1px;width:82vh;max-width:90%;transform:translateX(-50%)}
+.v-scope.rd i,.v-scope.rd u{background:transparent}.v-scope::after{content:'';position:absolute;left:50%;top:50%;width:calc(var(--u)*.9*var(--k));height:calc(var(--u)*.9*var(--k));border-radius:50%;background:#ff2a1a;transform:translate(-50%,-50%);box-shadow:0 0 0 2px rgba(0,0,0,.35)}
+.v-scope.rd::before{content:'';position:absolute;left:50%;top:50%;width:calc(var(--u)*9*var(--k));height:calc(var(--u)*9*var(--k));border:calc(var(--u)*.3*var(--k)) solid rgba(255,42,26,.85);border-radius:50%;transform:translate(-50%,-50%)}
+.v-scope b{position:absolute;left:0;right:0;bottom:calc(var(--u)*2*var(--k));text-align:center;color:#ffd21f;font:900 calc(var(--u)*1.7*var(--k))/1 Arial,sans-serif;letter-spacing:.06em;text-shadow:0 2px 6px #000}
 .v-ret{display:none;position:absolute;width:calc(var(--u)*6*var(--k));height:calc(var(--u)*6*var(--k));margin:calc(var(--u)*-3*var(--k)) 0 0 calc(var(--u)*-3*var(--k));border:calc(var(--u)*.35*var(--k)) solid #ff3a2a;border-radius:50%;box-shadow:0 0 0 calc(var(--u)*.15) rgba(0,0,0,.5);pointer-events:none}.v-ret::before,.v-ret::after{content:'';position:absolute;background:#ff3a2a;left:50%;top:50%}.v-ret::before{width:140%;height:calc(var(--u)*.25*var(--k));transform:translate(-50%,-50%)}.v-ret::after{height:140%;width:calc(var(--u)*.25*var(--k));transform:translate(-50%,-50%)}
 body.racing .v-name{animation:tagout .6s 7s forwards}@keyframes tagout{to{opacity:0}}
 .v-msg{position:absolute;left:0;right:0;top:17%;text-align:center;font:italic 900 calc(var(--u)*3.6*var(--k))/1.1 "Arial Black",Impact,Arial,sans-serif;text-shadow:0 calc(var(--u)*.45) 0 rgba(0,0,0,.6);opacity:0;transform:scale(.6);transition:opacity .15s,transform .2s cubic-bezier(.2,1.6,.4,1)}
@@ -109,6 +116,6 @@ body.racing .v-name{animation:tagout .6s 7s forwards}@keyframes tagout{to{opacit
 <div id="results" class="hid"><div class="res"><h2>RESULTADOS<small id="res-track"></small></h2><table><tbody id="res-body"></tbody></table><p>Toca <b>INICIAR</b> en el control para correr en <b id="res-next"></b></p></div></div>
 <div id="toast"></div><div id="net">Conectando…</div><div id="dbg"></div>
 <div id="load">Cargando ANDES PERÚ…</div>
-<script>window.RUSH_BUILD="12281224";if(typeof globalThis==="undefined")window.globalThis=window;</script>
-<script src="tv.js?v=12281224"></script>
+<script>window.RUSH_BUILD="12281307";if(typeof globalThis==="undefined")window.globalThis=window;</script>
+<script src="tv.js?v=12281307"></script>
 </body></html>

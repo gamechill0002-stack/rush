@@ -62,6 +62,12 @@ Ver `CREDITOS.md` (texturas Poly Haven CC0; música de 1917 en dominio público)
 - Netlify en pausa para publicar hasta el 13/01/2027 (créditos del plan gratis). `andesperu.netlify.app` sigue en línea con la versión 12281148 (sin armas).
 - Enlaces cortos gratis (is.gd, sin cuenta, no se pueden editar): `is.gd/andesperu` → juego en GitHub Pages; `is.gd/andesmando` → `c.html`. La sala muestra `is.gd/andesmando` cuando el juego se sirve desde github.io.
 
+## Modo mira y rendimiento en televisor (28/12, 08:30)
+Pedido del dueño tras probar en su televisor LG (video: ~10 cuadros por segundo, imagen pixelada, juego en cámara lenta).
+- **Modo mira** (`carrera.js`: `aimOn/aimOff/aimStep/fire`, `eye`): con balas, el botón APUNTAR hace que el ciclista se pare sobre la bici (pose de surf en `ciclista.js`, parámetro `aim`), la bici sigue sola (usa `botInput` como piloto automático), la cámara pasa a primera persona con aumento según el arma (`GUNS[k].fov`) y el celular muestra un panel para mover la mira (`ax`, `ay` en el mensaje `in`), DISPARAR y VOLVER A SENTARSE. El impacto se calcula por ángulo entre la mira y cada rival. El turbo se carga mientras apunta. Los rivales automáticos también se paran, apuntan y disparan con error.
+- **Televisor (gráficos bajo)**: de ~380 a ~140 dibujos por cuadro en Costa Verde: rivales a más de 9 m como una sola malla fija (`addLod`), piezas fijas sin recalcular posición y ocultas por distancia (`lowPrep/lowCullStep`), árboles a menor distancia, carros y armas lejanos ocultos, distancia de dibujo adaptable (`S.dk`). El reloj del juego ya no se frena a 20 cuadros/s (tope de `dt` 0.1 s). La resolución ya no baja si bajarla no mejora (límite del procesador). La sala muestra «Última carrera: N cuadros/s · dibujos · escala · tarjeta» para diagnosticar.
+- Sin medir todavía en el televisor real.
+
 ## Recursos pendientes (no conseguidos todavía)
 - **Ciclista humano con esqueleto (glTF/GLB, 8–15 mil triángulos, rig humanoide, texturas 1K–2K)** y **bici de descenso detallada (GLB)** con licencia para uso comercial. El modelo actual está hecho por código: es un paso intermedio, no el resultado final. Opciones a evaluar: Quaternius Universal Base Characters (CC0), Mixamo (requiere cuenta de Adobe del usuario), Sketchfab CC-BY (requiere cuenta).
 - Árboles y rocas con más detalle (Poly Haven tiene modelos CC0), mapas de normales en el terreno (ya descargado `senda_n.webp`, sin usar), HDRI de cielo.
